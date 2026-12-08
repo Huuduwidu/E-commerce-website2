@@ -1,0 +1,6 @@
+{
+  "name": "KORO STUDIO",
+  "description": "Architectural home objects storefront with real-time inventory management, secure payment gateway, order history, and admin operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
